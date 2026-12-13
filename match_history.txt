@@ -1,0 +1,5 @@
+Vivin|Delhi Warriors|33|4|12|Mumbai Strikers|37|1|10|2|Winner: Mumbai Strikers
+Vivinp|V|37|0|12|me|17|5|12|2|Winner: V
+Vivinp|V|15|2|12|me|17|0|6|2|Winner: me
+Vivinp|f|26|2|12|a|27|1|11|2|Winner: a
+Vivinp|g|43|1|12|h|33|0|12|2|Winner: g
